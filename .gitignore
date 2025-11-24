@@ -18,7 +18,6 @@
 
 # Libraries
 *.lib
-*.s
 *.a
 *.la
 *.lo
